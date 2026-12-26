@@ -1,6 +1,16 @@
+<div align="center">
+
+<img src="assets/icon.png" width="96" alt="">
+
 # Number to Stacks
 
-A Raycast extension for converting Minecraft item counts into stacks and back. All calculations run locally.
+**144 items? That's 2 stacks and 16.**
+
+A [Raycast](https://www.raycast.com) extension that converts Minecraft item counts into stacks and back. All calculations run locally.
+
+<img src="metadata/number-to-stacks-1.png" width="720" alt="Raycast showing 144 to stacks as 2 stacks and 16 items">
+
+</div>
 
 ## Type “144 to stacks” in Raycast
 
